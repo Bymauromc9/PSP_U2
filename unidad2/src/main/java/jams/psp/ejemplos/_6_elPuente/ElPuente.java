@@ -22,8 +22,6 @@ public class ElPuente {
 	public static void main(String[] args) {
 		Puente elPuente=new Puente();
 		
-
-		
 		System.out.println("###################### Se abre el puente");
 		int idPersona=1;
 		
